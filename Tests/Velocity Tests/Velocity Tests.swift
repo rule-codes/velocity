@@ -16,7 +16,7 @@ extension `Velocity Tests` {
 
     @Suite struct `A velocity is a length over a time` {
         @Test func `Its dimension balances`() {
-            #expect(Velocity.dimension == Measure<1, Space.Physical>.dimension / Time.Duration.dimension)
+            #expect(Velocity.dimension == Space::Space.Measure<1, Space.Physical>.dimension / Time.Duration.dimension)
         }
 
         @Test func `A length over a time, and back`() {
