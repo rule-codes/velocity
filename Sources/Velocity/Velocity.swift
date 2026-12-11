@@ -1,4 +1,3 @@
-/// Velocity: how fast, along one direction, stored in metres per second.
 public enum Velocity {}
 
 extension Velocity: Quantity.Kind {
@@ -6,6 +5,5 @@ extension Velocity: Quantity.Kind {
 }
 
 extension Velocity {
-    /// An amount of velocity, its scalar in metres per second.
     public typealias Value<Scalar> = Tagged<Velocity, Scalar>
 }
