@@ -1,10 +1,31 @@
 # velocity
 
-Use this package when a value is velocity: how fast, along one direction. Start from `Velocity`, a kind of quantity of quantity, and make an amount with `Velocity.amount(_:)`; it is a `Velocity.Value<Scalar>`, a `Tagged<Velocity, Scalar>`.
+Use this package when a value is velocity: how fast, along one direction.
 
-## Laws
+Class: atom.
 
-- An amount of velocity is stored in metres per second, the coherent SI unit, and is laid out exactly as its scalar.
-- Its dimension is length: 1, time: -1 (exponents of the base dimensions).
-- Amounts of velocity add, scale and compare as quantity gives every kind; they never mix with another kind, even one of the same dimension.
-- A length over a time is a velocity, and a velocity for a time is a length.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/velocity", branch: "main")`
+- `.product(name: "Velocity", package: "velocity")`
+
+## Products
+
+- `Velocity` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Velocity
+
+- `Velocity` (enum)
+- `Velocity.Value` (typealias)
